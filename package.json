@@ -1,0 +1,37 @@
+{
+  "name": "ctxbill",
+  "version": "0.1.0",
+  "description": "Shows what a coding agent loads before you type anything: CLAUDE.md, AGENTS.md, rules, skills and agents, with token estimates and what to cut.",
+  "type": "module",
+  "bin": {
+    "ctxbill": "bin/ctxbill.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "context-window",
+    "tokens",
+    "claude-md",
+    "agents-md",
+    "ai-agents",
+    "cursor-rules",
+    "cost",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/ctxbill.git"
+  }
+}

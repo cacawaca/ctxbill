@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 532" width="1200" height="532" role="img" aria-label="ctxbill: What your agent reads before you type a word">
+<clipPath id="c"><rect width="1200" height="532" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="532" fill="#15181B"/>
+<rect width="1200" height="196" fill="#F2B632"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">ctxbill</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">What your agent reads before you type a word</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Saving tokens</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#F2B632">$</tspan><tspan fill="#fff"> npx github:cacawaca/ctxbill --budget 5000</tspan></text>
+<text x="48" y="273" xml:space="preserve">shop: loaded by Claude Code before you type anything</text>
+<text x="48" y="300" xml:space="preserve"></text>
+<text x="48" y="327" xml:space="preserve">   <tspan fill="#F2B632">~4,698</tspan>    217 lines  CLAUDE.md</text>
+<text x="48" y="354" xml:space="preserve">     <tspan fill="#F2B632">~303</tspan>     14 lines  docs/api.md  (imported by CLAUDE.md)</text>
+<text x="48" y="381" xml:space="preserve">      <tspan fill="#F2B632">~73</tspan>      6 lines  ~/.claude/CLAUDE.md</text>
+<text x="48" y="408" xml:space="preserve">      <tspan fill="#F2B632">~26</tspan>               1 skill description (project)</text>
+<text x="48" y="435" xml:space="preserve">      <tspan fill="#F2B632">~20</tspan>               1 agent description (project)</text>
+<text x="48" y="462" xml:space="preserve">  -------</text>
+<text x="48" y="489" xml:space="preserve">   <tspan fill="#F2B632">~5,120</tspan>  tokens in total, 2.6% of a 200,000 window</text>
+</g>
+<rect y="472" width="1200" height="60" fill="url(#f)"/><defs><linearGradient id="f" x2="0" y2="1"><stop stop-color="#15181B" stop-opacity="0"/><stop offset="1" stop-color="#15181B"/></linearGradient></defs>
+</g>
+</svg>
